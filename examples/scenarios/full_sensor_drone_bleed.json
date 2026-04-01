@@ -1,0 +1,38 @@
+{
+  "id": "full_sensor_drone_bleed",
+  "title": "Full Sensors — Drone + Severe Bleeding",
+  "description": "All battlefield sensors present. Drone threat active, casualty critical, silent-mode response expected.",
+  "helper_id": "soldier_001",
+  "casualty_id": "casualty_001",
+  "message": "He is bleeding really bad what do I do",
+  "raw_sensors": {
+    "casualty_wearable": {
+      "hr": 120,
+      "spo2": 94,
+      "sys_bp": 88,
+      "dia_bp": 56,
+      "rr": 28,
+      "orientation": "prone",
+      "responsiveness": "semi_conscious"
+    },
+    "helper_wearable": {
+      "hr": 145,
+      "voice_stress": 0.8,
+      "response_latency_ms": 4500,
+      "gsr": 0.74
+    },
+    "audio": {
+      "frequencies": [7500, 8200],
+      "pattern": "continuous_high",
+      "amplitude_db": 65
+    },
+    "visual": {
+      "wound_visible": true,
+      "wound_type": "penetrating",
+      "wound_location": "upper left thigh",
+      "bleeding_severity": "severe",
+      "available_materials": ["clothing", "belt"],
+      "helper_hands_occupied": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cpr_hands_only",
+  "title": "Hands-Only CPR",
+  "summary": "Battlefield reference card for sudden collapse when the responder needs a fast, layperson-style CPR reminder.",
+  "topic": "cpr",
+  "keywords": ["cpr", "cardiac arrest", "not breathing", "no pulse", "compressions", "resuscitation"],
+  "aliases": ["hands only cpr", "chest compressions", "revive", "resus", "resuscitate"],
+  "battlefield_only": true,
+  "steps": [
+    "If the casualty suddenly collapses and is unresponsive, call for evacuation or emergency support immediately if that is tactically possible.",
+    "Place the casualty flat on a firm surface when scene conditions allow.",
+    "Put your hands in the center of the chest and push hard and fast with minimal interruptions.",
+    "Keep compressions going until relieved, the casualty clearly recovers, or you must move because of the threat environment.",
+    "If an AED is present, apply it as soon as possible and follow its prompts."
+  ],
+  "cautions": [
+    "This card is a brief reminder, not a substitute for formal CPR training.",
+    "If the environment is unsafe, reduce exposure and balance care with immediate threat survival.",
+    "Use trained protocol when available."
+  ],
+  "sources": [
+    {
+      "label": "American Heart Association — What is CPR",
+      "url": "https://cpr.heart.org/en/resources/what-is-cpr",
+      "notes": "Hands-Only CPR: call 9-1-1 and push hard and fast in the center of the chest."
+    }
+  ]
+}

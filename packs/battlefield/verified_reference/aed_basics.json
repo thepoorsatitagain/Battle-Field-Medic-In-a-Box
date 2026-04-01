@@ -1,0 +1,33 @@
+{
+  "id": "aed_basics",
+  "title": "AED Basics",
+  "summary": "Battlefield reference card for rapid AED use when a casualty is collapsed and an AED is available.",
+  "topic": "aed",
+  "keywords": ["aed", "defibrillator", "shock", "defib", "defibrillation"],
+  "aliases": ["automated external defibrillator", "defibrillator pads"],
+  "battlefield_only": true,
+  "steps": [
+    "Bring the AED to the casualty as soon as possible and turn it on.",
+    "Expose the chest and attach the pads exactly as shown on the device diagrams.",
+    "Stop touching the casualty when the AED says it is analyzing.",
+    "If a shock is advised, make sure everyone is clear and follow the device prompt.",
+    "Resume CPR immediately after the shock, or immediately if the AED says no shock is advised."
+  ],
+  "cautions": [
+    "Let the device guide the sequence; do not improvise around the voice prompts.",
+    "Keep interruptions in compressions as short as possible.",
+    "Use trained protocol when available."
+  ],
+  "sources": [
+    {
+      "label": "American Heart Association — AED and PAD Programs Q&A",
+      "url": "https://cpr.heart.org/en/-/media/CPR-Files/Training-Programs/AED-Implementation/2023-updates/KJ1683-AED-PAD-Program-QA.pdf?sc_lang=en",
+      "notes": "AEDs use voice prompts, lights, and screen messages to guide rescuers; anyone can operate one safely."
+    },
+    {
+      "label": "American Heart Association — AED fact sheet",
+      "url": "https://cpr.heart.org/-/media/CPR-Files/Training-Programs/AED-Implementation/2023-updates/AED-fact-sheet-Feb-2023.pdf",
+      "notes": "If no shock is advised, resume CPR; if a shock is delivered, resume CPR afterward."
+    }
+  ]
+}

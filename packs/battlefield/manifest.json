@@ -1,0 +1,26 @@
+{
+  "id": "battlefield",
+  "name": "Battlefield Casualty Care Pack",
+  "version": "1.0.0",
+  "description": "Tactical combat casualty care for non-medical helpers in environments where evacuation and medical personnel cannot reach the casualty.",
+  "modes": ["emergency", "hybrid"],
+  "reading_levels": ["child", "general", "technical"],
+  "languages": ["en"],
+  "safety_profile": "tactical",
+  "requires_auditor": true,
+  "requires_sensor_adapter": true,
+  "requires_clam": true,
+  "requires_ai_space": true,
+  "primary_use_case": "buddy_aid_no_evac",
+  "threat_environments": ["drone_active", "suppressing_fire", "no_evac"],
+  "protocols_included": [
+    "TCCC_care_under_fire",
+    "TCCC_tactical_field_care",
+    "improvised_tourniquet",
+    "wound_packing",
+    "airway_management_basic",
+    "hypothermia_prevention",
+    "stay_in_place_protocols",
+    "drone_threat_response"
+  ]
+}

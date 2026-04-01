@@ -1,0 +1,113 @@
+{
+  "device_id": "battlefield-001",
+  "organization": "Battlefield Edition",
+  "deployment_context": "tactical-casualty-care",
+  "mode": {
+    "current": "emergency",
+    "allowed": [
+      "emergency",
+      "hybrid"
+    ],
+    "switch_requires_key": true,
+    "switch_key_scope": "mode_control"
+  },
+  "modules": {
+    "education": {
+      "enabled": false,
+      "loaded": false
+    },
+    "medical": {
+      "enabled": true,
+      "loaded": true
+    },
+    "disaster": {
+      "enabled": true,
+      "loaded": true
+    },
+    "battlefield": {
+      "enabled": true,
+      "loaded": true
+    },
+    "agriculture": {
+      "enabled": false,
+      "loaded": false
+    }
+  },
+  "safety": {
+    "require_auditor": true,
+    "auditor_strict": true,
+    "allow_override_on_conflict": true,
+    "override_requires_key": true,
+    "override_key_scope": "safety_override",
+    "redaction_level": "minimal"
+  },
+  "output": {
+    "adapt_to_profile": true,
+    "default_reading_level": "general",
+    "default_format": "tactical",
+    "allow_profile_override": true
+  },
+  "sensors": {
+    "video": {
+      "enabled": true,
+      "source": "device_camera"
+    },
+    "wearables": {
+      "enabled": true,
+      "casualty_device": true,
+      "helper_device": true,
+      "vitals_interval_seconds": 5
+    },
+    "audio": {
+      "enabled": true,
+      "threat_detection": true,
+      "voice_stress_analysis": true,
+      "drone_detection": true
+    }
+  },
+  "clam": {
+    "enabled": true,
+    "battlefield_mode": true,
+    "stress_threshold_simplify": 0.7,
+    "stress_threshold_minimal": 0.9,
+    "silent_mode_auto_trigger": true,
+    "drone_silence_auto": true
+  },
+  "ai_space": {
+    "enabled": true,
+    "helper_persona": true,
+    "casualty_persona": true,
+    "dynamic_update": true
+  },
+  "network": {
+    "updates": {
+      "enabled": false
+    },
+    "escalation": {
+      "enabled": false
+    },
+    "telecom": {
+      "enabled": false
+    }
+  },
+  "rao": {
+    "enabled": true,
+    "transports": [
+      "burst_relay"
+    ]
+  },
+  "audit": {
+    "log_queries": true,
+    "log_responses": true,
+    "log_overrides": true,
+    "log_mode_changes": true,
+    "log_vitals": true,
+    "log_threat_events": true,
+    "retention_days": 365
+  },
+  "uncertainty": {
+    "stale_after_seconds": 20,
+    "low_confidence_threshold": 0.55,
+    "minimum_sources_for_high_confidence": 2
+  }
+}

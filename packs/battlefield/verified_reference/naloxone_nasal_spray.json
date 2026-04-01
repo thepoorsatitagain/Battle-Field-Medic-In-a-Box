@@ -1,0 +1,33 @@
+{
+  "id": "naloxone_nasal_spray",
+  "title": "Naloxone Nasal Spray",
+  "summary": "Battlefield reference card for suspected opioid overdose when naloxone nasal spray is available.",
+  "topic": "naloxone",
+  "keywords": ["naloxone", "narcan", "opioid overdose", "overdose", "opioid", "not waking up", "pinpoint pupils"],
+  "aliases": ["narcan", "naloxone spray", "opioid emergency"],
+  "battlefield_only": true,
+  "steps": [
+    "If opioid overdose is suspected, call for evacuation or emergency medical help immediately when tactically possible.",
+    "Check for responsiveness and breathing. If the casualty will not wake up or is breathing very slowly, get the nasal spray ready.",
+    "Lay the casualty on their back, support the neck so the head tilts back, place the nozzle into one nostril, and press the plunger firmly.",
+    "Move the casualty onto their side if you can do so safely and keep watching breathing and responsiveness.",
+    "If the casualty does not respond or improves and then worsens again, use a new device and repeat per the product instructions while waiting for help."
+  ],
+  "cautions": [
+    "Each nasal spray device is single-use and should not be tested before use.",
+    "Continue close observation and supportive care after the first dose.",
+    "Follow the product carton or enclosed instructions for the exact repeat-dose timing."
+  ],
+  "sources": [
+    {
+      "label": "FDA — Information about Naloxone and Nalmefene",
+      "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/information-about-naloxone-and-nalmefene",
+      "notes": "Naloxone reverses opioid overdose and can be administered by individuals with or without medical training."
+    },
+    {
+      "label": "FDA-approved NARCAN label / instructions",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208411Orig1s011lbl.pdf",
+      "notes": "For use in the nose only; one device contains one dose and sprays one time only."
+    }
+  ]
+}

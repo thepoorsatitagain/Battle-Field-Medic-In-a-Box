@@ -1,0 +1,13 @@
+{
+  "appId": "com.expertinabox.battlefield",
+  "appName": "Battlefield Client",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

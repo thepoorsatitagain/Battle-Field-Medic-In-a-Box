@@ -1,0 +1,6 @@
+{
+  "remote_api_enabled": true,
+  "api_token": "change-me-demo-token",
+  "allowed_origins": ["*"],
+  "allow_health_without_auth": true
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1728" />
+  <title>Battlefield Mobile Client</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">Battlefield Expert V2</div>
+        <h1>Battlefield Mobile Client</h1>
+      </div>
+      <button id="installBtn" class="ghost hidden" type="button">Install</button>
+    </header>
+
+    <section class="status-strip">
+      <div class="status-chip" id="networkChip">Checking network…</div>
+      <div class="status-chip" id="endpointChip">No endpoint saved</div>
+      <div class="status-chip" id="transportChip">Remote API</div>
+      <div class="status-chip" id="demoChip">Offline demo ready</div>
+    </section>
+
+    <main class="stack">
+      <section class="panel">
+        <details open>
+          <summary>Connection</summary>
+          <div class="section-body">
+            <label>
+              Primary API URL
+              <input id="primaryUrl" type="url" placeholder="https://example-host" autocapitalize="off" autocomplete="off" spellcheck="false" />
+            </label>
+            <label>
+              Fallback API URL (optional)
+              <input id="fallbackUrl" type="url" placeholder="http://192.168.1.10:8080" autocapitalize="off" autocomplete="off" spellcheck="false" />
+            </label>
+            <label>
+              API token
+              <input id="apiToken" type="password" placeholder="Bearer token" autocapitalize="off" autocomplete="off" spellcheck="false" />
+            </label>
+            <label>
+              Request mode
+              <select id="requestMode">
+                <option value="primary">Primary only</option>
+                <option value="auto">Remote auto fallback</option>
+                <option value="offline_demo">Offline demo only</option>
+                <option value="auto_demo">Remote auto + offline demo</option>
+              </select>
+            </label>
+            <label>
+              Timeout (seconds)
+              <input id="timeoutSeconds" type="number" min="2" max="60" step="1" value="10" />
+            </label>
+            <div class="button-row">
+              <button id="saveConfigBtn" class="primary" type="button">Save config</button>
+              <button id="checkStatusBtn" class="secondary" type="button">Check API</button>
+            </div>
+            <p class="help-text">Use HTTPS for internet-facing servers. Browsers will reject most self-signed certificates. Offline demo mode returns built-in canned scenarios instead of live API results.</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="panel">
+        <details open>
+          <summary>Quick presets</summary>
+          <div class="section-body preset-grid" id="presetGrid"></div>
+        </details>
+      </section>
+
+      <section class="panel">
+        <details open>
+          <summary>Battlefield query</summary>
+          <form id="queryForm" class="section-body stack-tight">
+            <label>
+              Message
+              <textarea id="message" placeholder="Describe the situation."></textarea>
+            </label>
+            <div class="two-col">
+              <label>
+                Helper ID
+                <input id="helperId" type="text" placeholder="soldier_001" />
+              </label>
+              <label>
+                Casualty ID
+                <input id="casualtyId" type="text" placeholder="casualty_001" />
+              </label>
+            </div>
+            <label>
+              Reading level
+              <select id="readingLevel">
+                <option value="general">General</option>
+                <option value="plain">Plain</option>
+                <option value="simple">Simple</option>
+              </select>
+            </label>
+            <label>
+              Raw sensors JSON
+              <textarea id="rawSensors" class="mono" placeholder='{"audio": {"frequencies": [8200]}}'></textarea>
+            </label>
+            <div class="button-row">
+              <button id="sendBtn" class="danger" type="submit">Send battlefield query</button>
+              <button id="clearBtn" class="secondary" type="button">Clear</button>
+            </div>
+          </form>
+        </details>
+      </section>
+
+      <section class="panel" id="statusPanel">
+        <div class="panel-head">
+          <h2>Connection status</h2>
+          <span class="mini-tag" id="statusTag">Idle</span>
+        </div>
+        <pre id="statusOutput" class="mono output-block empty">No status yet.</pre>
+      </section>
+
+      <section class="panel" id="responsePanel">
+        <div class="panel-head">
+          <h2>Latest response</h2>
+          <span class="mini-tag" id="responseTag">No response</span>
+        </div>
+        <div id="responseOutput" class="empty-state">Send a battlefield query or load a preset.</div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Recent history</h2>
+          <span class="mini-tag" id="historyTag">0 items</span>
+        </div>
+        <div id="historyList" class="stack-tight"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./offline_demo_data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

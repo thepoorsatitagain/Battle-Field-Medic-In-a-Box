@@ -1,0 +1,8 @@
+{
+  "remote_client_enabled": true,
+  "base_url": "https://your-remote-expert-host.example",
+  "api_token": "replace-this-token",
+  "default_backend": "auto",
+  "timeout_seconds": 8,
+  "verify_tls": true
+}

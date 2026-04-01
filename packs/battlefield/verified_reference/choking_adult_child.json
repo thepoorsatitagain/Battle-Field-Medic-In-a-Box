@@ -1,0 +1,28 @@
+{
+  "id": "choking_adult_child",
+  "title": "Choking — Adult or Child",
+  "summary": "Battlefield reference card for a conscious choking casualty when the responder needs a simple obstruction-clearing reminder.",
+  "topic": "choking",
+  "keywords": ["choking", "heimlich", "can't breathe", "airway blocked", "abdominal thrusts", "back blows"],
+  "aliases": ["heimlich maneuver", "airway obstruction", "foreign body airway obstruction"],
+  "battlefield_only": true,
+  "steps": [
+    "If the casualty can cough forcefully or speak, encourage coughing and keep watching closely.",
+    "If they cannot clear it, position yourself to the side and slightly behind them and give 5 firm back blows between the shoulder blades.",
+    "If the blockage remains, move behind them and give 5 abdominal thrusts.",
+    "Keep alternating 5 back blows and 5 abdominal thrusts until the object comes out, the casualty can breathe or speak, or they become unresponsive.",
+    "If the casualty becomes unresponsive, lower them to a firm surface and begin CPR according to your training and available support."
+  ],
+  "cautions": [
+    "Pregnancy, unusual body size, or other special situations may require chest thrusts instead of abdominal thrusts.",
+    "This is a brief reference card, not a substitute for certified first-aid training.",
+    "Use trained protocol when available."
+  ],
+  "sources": [
+    {
+      "label": "American Red Cross — Adult & Child Choking: Symptoms and First Aid",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking",
+      "notes": "Use 5 back blows followed by 5 abdominal thrusts; if the person becomes unresponsive, begin CPR according to training."
+    }
+  ]
+}

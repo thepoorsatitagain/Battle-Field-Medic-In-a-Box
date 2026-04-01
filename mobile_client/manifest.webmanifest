@@ -1,0 +1,17 @@
+{
+  "name": "Battlefield Mobile Client",
+  "short_name": "Battlefield",
+  "description": "Standalone mobile-first client for the Battlefield Expert V2 battlefield API.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09101b",
+  "theme_color": "#0f1728",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

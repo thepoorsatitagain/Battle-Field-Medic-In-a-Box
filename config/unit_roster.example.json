@@ -1,0 +1,25 @@
+{
+  "unit": "Example Platoon",
+  "personnel": [
+    {
+      "id": "soldier_001",
+      "name": "Example, J.",
+      "blood_type": "O+",
+      "allergies": [
+        "penicillin"
+      ],
+      "training_level": "buddy_aid_trained",
+      "deployments": 1,
+      "language": "en"
+    },
+    {
+      "id": "casualty_001",
+      "name": "Example, A.",
+      "blood_type": "A+",
+      "allergies": [],
+      "training_level": "untrained",
+      "deployments": 0,
+      "language": "en"
+    }
+  ]
+}
